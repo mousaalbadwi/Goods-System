@@ -1,0 +1,30 @@
+﻿@model GoodsDistributionSystem.Web.Models.ImportedGoodViewModel
+@{
+    ViewData["Title"] = "Product Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="card shadow p-4">
+        <h2 class="mb-4 text-info fw-bold"><i class="bi bi-box-seam"></i> Product Details</h2>
+        <dl class="row fs-5">
+            <dt class="col-sm-3">Name:</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+
+            <dt class="col-sm-3">Quantity:</dt>
+            <dd class="col-sm-9">@Model.Quantity</dd>
+
+            <dt class="col-sm-3">Cost:</dt>
+            <dd class="col-sm-9">@Model.Cost.ToString("C")</dd>
+
+            <dt class="col-sm-3">Arrival Date:</dt>
+            <dd class="col-sm-9">@Model.ArrivalDate.ToString("yyyy-MM-dd")</dd>
+
+            <dt class="col-sm-3">Import Source:</dt>
+            <dd class="col-sm-9">@Model.ImportSource</dd>
+        </dl>
+        <a href="@Url.Action("Index", "ImportedGoods")" class="btn btn-secondary rounded-pill px-4 fw-bold">
+            <i class="bi bi-arrow-left-circle"></i> Back to List
+        </a>
+    </div>
+</div>

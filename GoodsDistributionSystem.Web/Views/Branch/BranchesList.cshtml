@@ -1,0 +1,157 @@
+﻿@model List<GoodsDistributionSystem.Web.Models.BranchViewModel>
+@{
+    ViewData["Title"] = "Branches";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var search = Context.Request.Query["search"].ToString();
+    var cityFilter = Context.Request.Query["cityFilter"].ToString();
+    var statusFilter = Context.Request.Query["statusFilter"].ToString();
+}
+
+<style>
+    body {
+        background-color: #f7f6f4;
+    }
+
+    .branch-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+        .branch-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .branch-card img {
+            height: 180px;
+            object-fit: cover;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+    .search-bar {
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .action-buttons {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 15px;
+    }
+
+        .action-buttons form,
+        .action-buttons a {
+            flex: 1;
+            margin: 0 5px;
+        }
+</style>
+
+<h2 class="mb-4">🔍 Branch Directory</h2>
+
+<form class="row g-3 mb-4" method="get" id="searchForm">
+    <div class="col-md-4">
+        <input type="text" name="search" id="searchInput" class="form-control search-bar" placeholder="Search by branch name..." value="@search" />
+    </div>
+    <div class="col-md-3">
+        <select name="cityFilter" class="form-select">
+            <option value="">All Cities</option>
+            @foreach (var city in (ViewBag.Cities as List<string>).OrderBy(c => c))
+            {
+                <option value="@city" selected="@(city == cityFilter ? "selected" : null)">@city</option>
+            }
+        </select>
+    </div>
+    <div class="col-md-3">
+        <select name="statusFilter" class="form-select">
+            <option value="">All Statuses</option>
+            <option value="Active" selected="@(statusFilter == "Active" ? "selected" : null)">Active</option>
+            <option value="Inactive" selected="@(statusFilter == "Inactive" ? "selected" : null)">Inactive</option>
+        </select>
+    </div>
+    <div class="col-md-2 text-end">
+        <a href="/Branch/Create" class="btn btn-warning w-100"><i class="bi bi-plus-circle"></i> Add Branch</a>
+    </div>
+</form>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center">
+        🚫 No branches found matching your criteria.
+    </div>
+}
+else
+{
+    <div class="row" id="branchesContainer">
+        @foreach (var branch in Model)
+        {
+            <div class="col-md-4 mb-4 branch-item">
+                <div class="card branch-card">
+                    <img src="@(string.IsNullOrEmpty(branch.ImagePath) ? "/images/branch1.jpg" : branch.ImagePath)" class="card-img-top" alt="Image of @branch.Name branch" />
+                    <div class="card-body">
+                        <h5 class="card-title">@branch.Name</h5>
+                        <p class="card-text">
+                            <strong>City:</strong> @branch.City <br />
+                            <strong>Address:</strong> @branch.Address <br />
+                            <strong>Status:</strong>
+                            <span class="badge @(branch.IsActive ? "bg-success" : "bg-secondary")">
+                                @(branch.IsActive ? "Active" : "Inactive")
+                            </span>
+                        </p>
+
+                        <div class="action-buttons">
+                            <a href="/Branch/Edit/@branch.Id" class="btn btn-outline-primary btn-sm">
+                                <i class="bi bi-pencil-square"></i> Edit
+                            </a>
+                            <form method="post" action="/Branch/Delete/@branch.Id" class="delete-form">
+                                <button type="submit" class="btn btn-outline-danger btn-sm">
+                                    <i class="bi bi-trash"></i> Delete
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        // SweetAlert تأكيد الحذف
+        document.querySelectorAll('.delete-form').forEach(form => {
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                Swal.fire({
+                    title: 'Are you sure?',
+                    text: "This branch will be permanently deleted.",
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#d33',
+                    cancelButtonColor: '#3085d6',
+                    confirmButtonText: 'Yes, delete it!'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        form.submit();
+                    }
+                });
+            });
+        });
+
+        // بحث مباشر
+        const searchInput = document.getElementById("searchInput");
+        const branchItems = document.querySelectorAll(".branch-item");
+
+        searchInput.addEventListener("keyup", function () {
+            const searchValue = this.value.toLowerCase();
+            branchItems.forEach(item => {
+                const title = item.querySelector(".card-title").textContent.toLowerCase();
+                item.style.display = title.includes(searchValue) ? "block" : "none";
+            });
+        });
+    </script>
+}

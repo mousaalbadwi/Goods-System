@@ -1,0 +1,169 @@
+﻿@model GoodsDistributionSystem.Web.Models.LoginViewModel
+@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-image: url('/images/login3.jpg'); /* ضع الصورة داخل wwwroot/images/ */
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        position: relative;
+    }
+
+        /* طبقة تغميق بسيطة */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.4);
+            z-index: -1;
+        }
+
+    .login-wrapper {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 60px 20px;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 500px;
+        background-color: rgba(255, 255, 255, 0.9); /* شفاف */
+        border-radius: 18px;
+        padding: 50px 40px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        border-top: 6px solid #ff9800;
+        backdrop-filter: blur(5px);
+        text-align: center;
+    }
+
+        .login-card img {
+            width: 60px;
+            margin-bottom: 15px;
+        }
+
+    h2 {
+        margin-bottom: 25px;
+        color: #ff9800;
+        font-weight: bold;
+    }
+
+    .form-control {
+        padding: 14px;
+        margin-bottom: 18px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        font-size: 15px;
+    }
+
+        .form-control:focus {
+            border-color: #ff9800;
+            box-shadow: none;
+        }
+
+    .btn-submit {
+        background-color: #ff9800;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        width: 100%;
+        padding: 14px;
+        font-weight: bold;
+        transition: background-color 0.3s;
+    }
+
+        .btn-submit:hover {
+            background-color: #e68900;
+        }
+
+    .btn-secondary {
+        background-color: transparent;
+        color: #ff9800;
+        border: 2px solid #ff9800;
+        width: 100%;
+        padding: 14px;
+        border-radius: 8px;
+        font-weight: bold;
+        margin-top: 15px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-secondary:hover {
+            background-color: #ff9800;
+            color: white;
+        }
+
+    .text-danger {
+        font-size: 13px;
+        text-align: left;
+        margin-bottom: 8px;
+        color: red;
+    }
+
+    .forgot-password {
+        font-size: 13px;
+        display: block;
+        text-align: right;
+        color: #ff9800;
+        margin-bottom: 12px;
+        text-decoration: none;
+    }
+
+        .forgot-password:hover {
+            text-decoration: underline;
+        }
+
+    .remember {
+        display: flex;
+        align-items: center;
+        margin-bottom: 18px;
+        font-size: 14px;
+    }
+
+        .remember input {
+            margin-right: 6px;
+        }
+</style>
+
+<div class="container login-wrapper">
+    <div class="login-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1053/1053244.png" alt="Login Icon" />
+        <h2>Log in</h2>
+
+        <form asp-action="Login" asp-controller="Account" method="post" novalidate>
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <input asp-for="PhoneNumber" class="form-control" placeholder="Phone Number or Email" />
+            <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+
+            <input asp-for="Password" class="form-control" type="password" placeholder="Password" />
+            <span asp-validation-for="Password" class="text-danger"></span>
+
+            <a href="#" class="forgot-password">Forgot password?</a>
+
+            <div class="remember">
+                <input type="checkbox" id="rememberMe" />
+                <label for="rememberMe">Remember me</label>
+            </div>
+
+            <button type="submit" class="btn-submit">Log In</button>
+        </form>
+
+        <form asp-action="SignUp" asp-controller="Account" method="get">
+            <button type="submit" class="btn-secondary">Don't have an account? Sign Up</button>
+        </form>
+    </div>
+</div>

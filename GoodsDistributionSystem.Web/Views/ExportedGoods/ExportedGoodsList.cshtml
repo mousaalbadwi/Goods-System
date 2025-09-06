@@ -1,0 +1,44 @@
+﻿@model List<GoodsDistributionSystem.Web.Models.ExportedGoodViewModel>
+@{
+    ViewData["Title"] = "Exported Goods";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Exported Goods List</h2>
+        <a class="btn btn-warning rounded-pill" href="@Url.Action("AddExportedGood", "ExportedGoods")">
+            <i class="bi bi-plus-circle"></i> Add Exported Good
+        </a>
+    </div>
+
+    <div class="card shadow">
+        <div class="table-responsive">
+            <table class="table table-hover text-center">
+                <thead class="table-warning">
+                    <tr>
+                        <th>Imported Good</th>
+                        <th>Branch</th>
+                        <th>Export Date</th>
+                        <th>Quantity</th>
+                        <th>Profit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.ImportedGoodName</td>
+                            <td>@item.BranchName</td>
+                            <td>@item.ExportDate.ToString("yyyy-MM-dd")</td>
+                            <td>@item.Quantity</td>
+                            <td>@item.Profit.ToString("C")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

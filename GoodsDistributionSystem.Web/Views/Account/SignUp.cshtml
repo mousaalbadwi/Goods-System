@@ -1,0 +1,153 @@
+﻿@model GoodsDistributionSystem.Web.Models.UserViewModel
+@{
+    ViewData["Title"] = "Sign Up";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-image: url('/images/signup.jpg'); /* تأكد إنها داخل wwwroot/images/ */
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.4);
+            z-index: -1;
+        }
+
+    .signup-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 60px 20px;
+        flex: 1;
+    }
+
+    .signup-card {
+        width: 100%;
+        max-width: 520px;
+        background-color: rgba(255, 255, 255, 0.9); /* شفافية */
+        border-radius: 18px;
+        padding: 60px 50px;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        border-top: 6px solid #ff9800;
+        backdrop-filter: blur(5px);
+        text-align: center;
+    }
+
+        .signup-card img {
+            width: 60px;
+            margin-bottom: 15px;
+        }
+
+    h2 {
+        margin-bottom: 30px;
+        color: #ff9800;
+        font-weight: bold;
+        font-size: 28px;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 14px;
+        margin-bottom: 18px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 15px;
+    }
+
+        .form-control:focus {
+            border-color: #ff9800;
+            box-shadow: none;
+        }
+
+    .btn-submit {
+        width: 100%;
+        padding: 14px;
+        background-color: #ff9800;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-submit:hover {
+            background-color: #e68900;
+        }
+
+    .btn-secondary {
+        width: 100%;
+        padding: 14px;
+        background-color: transparent;
+        color: #ff9800;
+        border: 2px solid #ff9800;
+        border-radius: 8px;
+        font-weight: bold;
+        font-size: 16px;
+        margin-top: 15px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+        .btn-secondary:hover {
+            background-color: #ff9800;
+            color: white;
+        }
+
+    .text-danger {
+        color: red;
+        font-size: 13px;
+        text-align: left;
+        margin-bottom: 8px;
+    }
+</style>
+
+<div class="container signup-wrapper">
+    <div class="signup-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1053/1053244.png" alt="SignUp Icon" />
+        <h2>Create Account</h2>
+
+        <form asp-action="SignUp" asp-controller="Account" method="post" novalidate>
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <input asp-for="FullName" class="form-control" placeholder="Full Name" />
+            <span asp-validation-for="FullName" class="text-danger"></span>
+
+            <input asp-for="PhoneNumber" class="form-control" placeholder="Phone Number (e.g. 0791234567)" />
+            <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+
+            <input asp-for="Password" class="form-control" type="password" placeholder="Password" />
+            <span asp-validation-for="Password" class="text-danger"></span>
+
+            <input asp-for="ConfirmPassword" class="form-control" type="password" placeholder="Confirm Password" />
+            <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+
+            <button type="submit" class="btn-submit">Sign Up</button>
+        </form>
+
+        <form asp-action="Login" asp-controller="Account" method="get">
+            <button type="submit" class="btn-secondary">Already have an account? Log In</button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+}

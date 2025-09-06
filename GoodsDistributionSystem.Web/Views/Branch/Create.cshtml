@@ -1,0 +1,64 @@
+﻿@model BranchViewModel
+@{
+    ViewData["Title"] = "Add New Branch";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-header bg-primary text-white rounded-top-4">
+            <h3 class="mb-0"><i class="fas fa-plus-circle me-2"></i> Add New Branch</h3>
+        </div>
+
+        <div class="card-body px-4 py-4">
+            <form asp-action="Create" asp-controller="Branch" enctype="multipart/form-data" method="post">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label asp-for="Name" class="form-label fw-semibold"><i class="fas fa-building me-1"></i> Branch Name</label>
+                        <input asp-for="Name" class="form-control" placeholder="e.g. Amman Main Branch" />
+                        <span asp-validation-for="Name" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="City" class="form-label fw-semibold"><i class="fas fa-city me-1"></i> City</label>
+                        <input asp-for="City" class="form-control" placeholder="e.g. Amman" />
+                        <span asp-validation-for="City" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-12">
+                        <label asp-for="Address" class="form-label fw-semibold"><i class="fas fa-map-marker-alt me-1"></i> Address</label>
+                        <input asp-for="Address" class="form-control" placeholder="e.g. Downtown, King Hussein St." />
+                        <span asp-validation-for="Address" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="IsActive" class="form-label fw-semibold"><i class="fas fa-toggle-on me-1"></i> Status</label>
+                        <select asp-for="IsActive" class="form-select">
+                            <option value="true">Active</option>
+                            <option value="false">Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="ImageFile" class="form-label fw-semibold"><i class="fas fa-image me-1"></i> Branch Image</label>
+                        <input asp-for="ImageFile" type="file" class="form-control" />
+                        <span asp-validation-for="ImageFile" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="mt-4 d-flex justify-content-between">
+                    <button type="submit" class="btn btn-success px-4 py-2">
+                        <i class="fas fa-check-circle me-1"></i> Save Branch
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary px-4 py-2">
+                        <i class="fas fa-arrow-left me-1"></i> Back to List
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

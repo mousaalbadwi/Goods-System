@@ -1,0 +1,17 @@
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\bin\Debug\net8.0\GoodsDistributionSystem.Infrastructure.deps.json
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\bin\Debug\net8.0\GoodsDistributionSystem.Infrastructure.dll
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\bin\Debug\net8.0\GoodsDistributionSystem.Infrastructure.pdb
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\bin\Debug\net8.0\GoodsDistributionSystem.Application.dll
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\bin\Debug\net8.0\GoodsDistributionSystem.Domain.dll
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\bin\Debug\net8.0\GoodsDistributionSystem.Application.pdb
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\bin\Debug\net8.0\GoodsDistributionSystem.Domain.pdb
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDistributionSystem.Infrastructure.csproj.AssemblyReference.cache
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDistributionSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDistributionSystem.Infrastructure.AssemblyInfoInputs.cache
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDistributionSystem.Infrastructure.AssemblyInfo.cs
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDistributionSystem.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDis.BFA8B1DD.Up2Date
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDistributionSystem.Infrastructure.dll
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\refint\GoodsDistributionSystem.Infrastructure.dll
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\GoodsDistributionSystem.Infrastructure.pdb
+E:\Asp.net\GoodsDistributionSystem.Infrastructure\obj\Debug\net8.0\ref\GoodsDistributionSystem.Infrastructure.dll

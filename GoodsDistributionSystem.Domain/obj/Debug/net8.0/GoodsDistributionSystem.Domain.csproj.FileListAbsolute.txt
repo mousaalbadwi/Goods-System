@@ -1,0 +1,11 @@
+E:\Asp.net\GoodsDistributionSystem.Domain\bin\Debug\net8.0\GoodsDistributionSystem.Domain.deps.json
+E:\Asp.net\GoodsDistributionSystem.Domain\bin\Debug\net8.0\GoodsDistributionSystem.Domain.dll
+E:\Asp.net\GoodsDistributionSystem.Domain\bin\Debug\net8.0\GoodsDistributionSystem.Domain.pdb
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\GoodsDistributionSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\GoodsDistributionSystem.Domain.AssemblyInfoInputs.cache
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\GoodsDistributionSystem.Domain.AssemblyInfo.cs
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\GoodsDistributionSystem.Domain.csproj.CoreCompileInputs.cache
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\GoodsDistributionSystem.Domain.dll
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\refint\GoodsDistributionSystem.Domain.dll
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\GoodsDistributionSystem.Domain.pdb
+E:\Asp.net\GoodsDistributionSystem.Domain\obj\Debug\net8.0\ref\GoodsDistributionSystem.Domain.dll

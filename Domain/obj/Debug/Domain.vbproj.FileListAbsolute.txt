@@ -1,0 +1,10 @@
+E:\Asp.net\Domain\bin\Debug\Domain.dll
+E:\Asp.net\Domain\bin\Debug\Domain.pdb
+E:\Asp.net\Domain\bin\Debug\Domain.xml
+E:\Asp.net\Domain\obj\Debug\Domain.vbproj.AssemblyReference.cache
+E:\Asp.net\Domain\obj\Debug\Domain.Resources.resources
+E:\Asp.net\Domain\obj\Debug\Domain.vbproj.GenerateResource.cache
+E:\Asp.net\Domain\obj\Debug\Domain.vbproj.CoreCompileInputs.cache
+E:\Asp.net\Domain\obj\Debug\Domain.dll
+E:\Asp.net\Domain\obj\Debug\Domain.xml
+E:\Asp.net\Domain\obj\Debug\Domain.pdb

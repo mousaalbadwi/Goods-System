@@ -1,0 +1,17 @@
+E:\Asp.net\Application\bin\Debug\Application.dll
+E:\Asp.net\Application\bin\Debug\Application.pdb
+E:\Asp.net\Application\bin\Debug\Application.xml
+E:\Asp.net\Application\bin\Debug\Domain.dll
+E:\Asp.net\Application\bin\Debug\Infrastructure.dll
+E:\Asp.net\Application\bin\Debug\Domain.pdb
+E:\Asp.net\Application\bin\Debug\Domain.xml
+E:\Asp.net\Application\bin\Debug\Infrastructure.pdb
+E:\Asp.net\Application\bin\Debug\Infrastructure.xml
+E:\Asp.net\Application\obj\Debug\Application.vbproj.AssemblyReference.cache
+E:\Asp.net\Application\obj\Debug\Application.Resources.resources
+E:\Asp.net\Application\obj\Debug\Application.vbproj.GenerateResource.cache
+E:\Asp.net\Application\obj\Debug\Application.vbproj.CoreCompileInputs.cache
+E:\Asp.net\Application\obj\Debug\Applicat.4282EC6F.Up2Date
+E:\Asp.net\Application\obj\Debug\Application.dll
+E:\Asp.net\Application\obj\Debug\Application.xml
+E:\Asp.net\Application\obj\Debug\Application.pdb

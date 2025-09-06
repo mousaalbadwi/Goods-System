@@ -1,0 +1,377 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Asp.net\\GoodsDistributionSystem.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\controllers\\exportedgoodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:controllers\\exportedgoodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\models\\exportedgoodviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:models\\exportedgoodviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C243DB-92F7-4530-88C9-99C6EF65CE32}|..\\GoodsDistributionSystem.Domain\\GoodsDistributionSystem.Domain.csproj|e:\\asp.net\\goodsdistributionsystem.domain\\entities\\exportedgood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C243DB-92F7-4530-88C9-99C6EF65CE32}|..\\GoodsDistributionSystem.Domain\\GoodsDistributionSystem.Domain.csproj|e:\\asp.net\\goodsdistributionsystem.domain\\entities\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\exportedgoods\\addexportedgood.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\exportedgoods\\addexportedgood.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\branch\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\branch\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\branch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\branch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\branch\\brancheslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\branch\\brancheslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\models\\branchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:models\\branchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\welcome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\welcome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\controllers\\welcomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:controllers\\welcomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\importedgoods\\importedgoodslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\importedgoods\\importedgoodslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\importedgoods\\importedgooddetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\importedgoods\\importedgooddetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\importedgoods\\editimportedgood.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\importedgoods\\editimportedgood.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|e:\\asp.net\\goodsdistributionsystem.web\\views\\goods\\addimportedgood.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A31DAE9-89A7-4445-88D9-15D5D5741811}|GoodsDistributionSystem.Web.csproj|solutionrelative:views\\goods\\addimportedgood.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:42:23.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:42:13.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExportedGood.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Domain\\Entities\\ExportedGood.cs",
+              "RelativeDocumentMoniker": "..\\GoodsDistributionSystem.Domain\\Entities\\ExportedGood.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Domain\\Entities\\ExportedGood.cs",
+              "RelativeToolTip": "..\\GoodsDistributionSystem.Domain\\Entities\\ExportedGood.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T10:59:20.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExportedGoodsController.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\ExportedGoodsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExportedGoodsController.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\ExportedGoodsController.cs",
+              "RelativeToolTip": "Controllers\\ExportedGoodsController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:49:16.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExportedGoodViewModel.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Models\\ExportedGoodViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ExportedGoodViewModel.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Models\\ExportedGoodViewModel.cs",
+              "RelativeToolTip": "Models\\ExportedGoodViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:45:31.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Domain\\Entities\\Branch.cs",
+              "RelativeDocumentMoniker": "..\\GoodsDistributionSystem.Domain\\Entities\\Branch.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Domain\\Entities\\Branch.cs",
+              "RelativeToolTip": "..\\GoodsDistributionSystem.Domain\\Entities\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:49:50.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddExportedGood.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ExportedGoods\\AddExportedGood.cshtml",
+              "RelativeDocumentMoniker": "Views\\ExportedGoods\\AddExportedGood.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ExportedGoods\\AddExportedGood.cshtml",
+              "RelativeToolTip": "Views\\ExportedGoods\\AddExportedGood.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T09:47:42.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Branch\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Branch\\Edit.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Branch\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Branch\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAowEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T09:25:15.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Branch\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Branch\\Create.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Branch\\Create.cshtml",
+              "RelativeToolTip": "Views\\Branch\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T06:45:28.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BranchesList.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Branch\\BranchesList.cshtml",
+              "RelativeDocumentMoniker": "Views\\Branch\\BranchesList.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Branch\\BranchesList.cshtml",
+              "RelativeToolTip": "Views\\Branch\\BranchesList.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAowGIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T05:47:12.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BranchController.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\BranchController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BranchController.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\BranchController.cs",
+              "RelativeToolTip": "Controllers\\BranchController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:43:21.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BranchViewModel.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Models\\BranchViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\BranchViewModel.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Models\\BranchViewModel.cs",
+              "RelativeToolTip": "Models\\BranchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:41:50.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAABcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T15:47:11.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginViewModel.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:04:08.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Welcome\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Welcome\\Index.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Welcome\\Index.cshtml",
+              "RelativeToolTip": "Views\\Welcome\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAADoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T10:57:47.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ImportedGoodDetails.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ImportedGoods\\ImportedGoodDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\ImportedGoods\\ImportedGoodDetails.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ImportedGoods\\ImportedGoodDetails.cshtml",
+              "RelativeToolTip": "Views\\ImportedGoods\\ImportedGoodDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T11:13:04.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ImportedGoodsList.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ImportedGoods\\ImportedGoodsList.cshtml",
+              "RelativeDocumentMoniker": "Views\\ImportedGoods\\ImportedGoodsList.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ImportedGoods\\ImportedGoodsList.cshtml",
+              "RelativeToolTip": "Views\\ImportedGoods\\ImportedGoodsList.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T08:13:55.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WelcomeController.cs",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\WelcomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WelcomeController.cs",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Controllers\\WelcomeController.cs",
+              "RelativeToolTip": "Controllers\\WelcomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T10:56:19.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAC4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T11:34:43.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditImportedGood.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ImportedGoods\\EditImportedGood.cshtml",
+              "RelativeDocumentMoniker": "Views\\ImportedGoods\\EditImportedGood.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\ImportedGoods\\EditImportedGood.cshtml",
+              "RelativeToolTip": "Views\\ImportedGoods\\EditImportedGood.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T11:01:22.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddImportedGood.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Goods\\AddImportedGood.cshtml",
+              "RelativeDocumentMoniker": "Views\\Goods\\AddImportedGood.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Goods\\AddImportedGood.cshtml",
+              "RelativeToolTip": "Views\\Goods\\AddImportedGood.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T06:38:04.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Account\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\SignUp.cshtml",
+              "ToolTip": "E:\\Asp.net\\GoodsDistributionSystem.Web\\Views\\Account\\SignUp.cshtml",
+              "RelativeToolTip": "Views\\Account\\SignUp.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T11:44:19.766Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
